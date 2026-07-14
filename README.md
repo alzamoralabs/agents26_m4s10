@@ -59,3 +59,4 @@ dependencias de otros archivos del repo:
 - Todo el código fue validado sintáctica y estructuralmente (compilación
   + construcción real del agente) contra `langchain==1.3.13`,
   `langgraph==1.2.9` y `langchain-ollama==1.1.0`.
+# agents26_m4s10
